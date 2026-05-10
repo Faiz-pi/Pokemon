@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 1</title>
+    <style>
+        *{
+            margin: 0;
+            font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        .container{
+            position: relative;
+        }
+        img{
+            width:150px;
+        }
+        .logo{
+            position: absolute;
+            top: 0%;
+            left: 0%;
+            padding:15px;
+        }
+        .menu{
+            position: absolute;
+            top: 0%;
+            right: 0%;
+            padding:20px;
+        }
+        .left{
+            position:absolute;
+            width: 60%;
+            height: 100vh;
+            top: 0%;
+            left: 0%;
+            /* background-color:#fbc02d; */
+            background-color: #ffcc00;
+            z-index: -1;
+        }
+        .right{
+            position:absolute;
+            width: 40%;
+            height: 100vh;
+            top: 0%;
+            right: 0%;
+            background-color:#ffe097;
+            z-index: -1;
+        }
+        .pokemon_des{
+            position: absolute;
+            top: 150px;
+            margin-left: 100px;
+        }
+        h2{
+            font-size: 110px;
+        }
+        .pokemon_des h3{
+            letter-spacing: 5px;
+        }
+        .pokeball{
+            position: absolute;
+            top: 510px;
+            margin-left: 50px;
+        }
+        .dots{
+            position: absolute;
+            right: 20px;
+            top: 250px;
+        }
+        .dv{
+            width:14px;
+            height:14px;
+            border-radius:50%;
+            background:#f7c600;
+            margin:10px 0;
+        }
+        .dv.active{
+            background-color: black;
+        }
+        svg{
+            opacity: 50%;
+        }
+        .pikachu img{
+            width: 500px;
+            height: 500px;
+            position: absolute;
+            top: 75px;
+            left:42%;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo"><img src="https://upload.wikimedia.org/wikipedia/commons/9/98/International_Pok%C3%A9mon_logo.svg" alt=""></div>
+        <div class="menu"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="50px" height="50px"><path d="M 3 9 A 1.0001 1.0001 0 1 0 3 11 L 47 11 A 1.0001 1.0001 0 1 0 47 9 L 3 9 z M 3 24 A 1.0001 1.0001 0 1 0 3 26 L 47 26 A 1.0001 1.0001 0 1 0 47 24 L 3 24 z M 3 39 A 1.0001 1.0001 0 1 0 3 41 L 47 41 A 1.0001 1.0001 0 1 0 47 39 L 3 39 z"/></svg></div>
+        
+        <div class="left"></div>
+        <div class="right"></div>
+
+        <div class="pokemon_des">
+            <h3>POKEMON GEN I</h3>
+            <h2>Pikachu</h2>
+            <p>Pikachu is an Electric-type Pokemon introduced<br>
+            in Generation I. Pikachu are small, chubby,<br>and incredibly cute mouse-like Pokemon.<br>
+            They are almost completely covered by <br>yellow fur.
+            </p>
+            <br>
+            <h3>---- 01/08</h3>
+        </div>
+
+        <div class="pokeball"><svg width="200" height="200" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="50" cy="50" r="45" stroke="#808080" stroke-width="8"/>
+  
+  <path d="M 5 50 H 35 M 65 50 H 95" stroke="#808080" stroke-width="8" stroke-linecap="round"/>
+  
+  <circle cx="50" cy="50" r="15" stroke="#808080" stroke-width="8"/>
+</svg></div>
+
+        <div class="dots">
+            <div class="dv active"></div>
+            <div class="dv"></div>
+            <div class="dv"></div>
+            <div class="dv"></div>
+            <div class="dv"></div>
+        </div>
+
+        <div class="pikachu"><img src="pikachu.png" alt=""></div>
+    </div>
+</body>
+</html>
